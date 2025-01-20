@@ -1,6 +1,6 @@
 **Projects**
 
-*** Data Analyst at Nueve Solutions(Austin, Texas):**
+***** Data Analyst at Nueve Solutions(Austin, Texas):****
 * Created standardized reporting templates for billing and revenue analysis, enhancing data efficiency and cutting turnaround time by 35% and enabling rapid financial insights for cost-saving decisions.
 * Conducted client segmentation and targeting analysis, using statistical reports to correct data inconsistencies, achieving over 97% accuracy and informing targeted marketing strategies
 * Streamlined client behavior analysis by automating custom SQL reporting, reducing report generation time from 4 hours to 1 hour, helping in product and service customization
