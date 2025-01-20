@@ -1,20 +1,7 @@
-**Welcome to the HealthCare-Analytics wiki!**
+* Healthcare Analytics: This repository contains multiple healthcare analytics projects, including diabetic patient analysis, heart disease prediction, and COVID-19 dashboards.
 
-**
-**Problem Statement:**
-* This repository contains multiple healthcare analytics projects, including diabetic patient analysis, heart disease prediction, and COVID-19 dashboards.
+•Medical Wastage Analysis (Tableau): Evaluated the impact of COVID-19 on medical wastage through customized interactive reports and data visualization dashboards. Visualized wastage causes during the pandemic by performing trend analysis
 
-**Code and Results:** 
-* Each project includes code for data preprocessing, analysis, and visualization. For example, the heart disease prediction project uses machine learning algorithms to predict the likelihood of heart disease based on patient data. The results are demonstrated through performance metrics and visualizations.
+•COVID-19 impact on NYC Citi Bike Rentals (Python): Analyzed 12+ million rows of bike rental data from 2019 & 2020 to estimate the impact of COVID-19 on Citi Bike’s revenue. Created data visualizations to highlight the rider behavioral & demographic trends
 
-**Diabetes Dataset**
-Description: A dataset containing diagnostic measurements for diabetes, including glucose levels, blood pressure, BMI, and other health indicators.
-Use Case: Build a predictive model to identify diabetes risk and analyze correlations between predictors and outcomes.
-
-**Mental Health Dataset**
-Contains code used to generate summary statistics and/or analyze the datasets considered for review in the CLPsych paper.
-
-**Obesity and Lifestyle Dataset**
-Outcome and Analysis:
-Insights: The model will help you determine the impact of lifestyle choices on obesity and identify key factors like physical activity, diet, and sleep patterns.
-Visualization: You can create interactive dashboards in Tableau or Power BI to show the correlation between lifestyle factors and obesity.
+•United Nations Data Dashboard (SQL, Tableau): Analyzed 20 GB of voting patterns data for the past 20 years. Developed dashboard, visualizations to identify patterns across top keywords
